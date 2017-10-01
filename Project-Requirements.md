@@ -23,7 +23,7 @@
 * 1.5 Game Requirements
 
 
-## Non-Functional Requşrements
+## Non-Functional Requirements
 
 
 
