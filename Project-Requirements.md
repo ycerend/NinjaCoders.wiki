@@ -21,29 +21,29 @@
         * 1.1.1.3. Children forgetting their passwords or usernames should be able to learn their passwords and usernames via their e-mail addresses.
 
      * 1.1.2. Trainee requirements
-        *1.1.2.1 Every trainee should be able to access their predefined courses.
-        *1.1.2.2 Every trainee should be able to comment the lectures.
-        *1.1.2.3 Every trainee should be able to ask a question in the course.
-        *1.1.2.4 Every trainee should be able to view their level on their registered courses.
-        *1.1.2.5 Every trainee should be able to view and edit their personal page.
+        * 1.1.2.1 Every trainee should be able to access their predefined courses.
+        * 1.1.2.2 Every trainee should be able to comment the lectures.
+        * 1.1.2.3 Every trainee should be able to ask a question in the course.
+        * 1.1.2.4 Every trainee should be able to view their level on their registered courses.
+        * 1.1.2.5 Every trainee should be able to view and edit their personal page.
 
      * 1.1.3. Instructor requirements
-        *1.1.3.1 Every instructor should be able to access their predefined courses.
-        *1.1.3.2 Every instructor should be able to view educator course materials.
-        *1.1.3.3 Every instructor should be able to ask a question in the course's educator area.
-        *1.1.3.4 Every instructor should be able to create code for 10 trainee.
-        *1.1.3.5 Every instructor should be able to view and edit their personal page.
+        * 1.1.3.1 Every instructor should be able to access their predefined courses.
+        * 1.1.3.2 Every instructor should be able to view educator course materials.
+        * 1.1.3.3 Every instructor should be able to ask a question in the course's educator area.
+        * 1.1.3.4 Every instructor should be able to create code for 10 trainee.
+        * 1.1.3.5 Every instructor should be able to view and edit their personal page.
 
     * 1.1.4. ToyUser requirements (Not in version 1)
-        *1.1.4.1 Every ToyUser should be able to access toy page and toy course.
-        *1.1.4.2 Every ToyUser should be able to view and edit their personal page.
+        * 1.1.4.1 Every ToyUser should be able to access toy page and toy course.
+        * 1.1.4.2 Every ToyUser should be able to view and edit their personal page.
 
     * 1.1.5. Master requirements 
-        *1.1.5.1 Every master should be able to access all courses.
-        *1.1.5.2 Every master should be able to create code for trainee, toyUser and educator
-        *1.1.5.3 Every master should be able to answer the questions.
-        *1.1.5.4 Every master should be able to comment the lectures.
-        *1.1.5.5 Every master should be able to view and edit their personal page.
+        * 1.1.5.1 Every master should be able to access all courses.
+        * 1.1.5.2 Every master should be able to create code for trainee, toyUser and educator
+        * 1.1.5.3 Every master should be able to answer the questions.
+        * 1.1.5.4 Every master should be able to comment the lectures.
+        * 1.1.5.5 Every master should be able to view and edit their personal page.
  
 
 * 1.2 Course Requirements
