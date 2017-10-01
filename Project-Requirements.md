@@ -13,7 +13,7 @@
 * **Answer:** An answer which is created for the specific question.
 * **Video:**  A recording of moving pictures and sound, especially as a digital file, DVD, etc. 
 
-##  1. Functional Requirements
+##  Functional Requirements
  * 1.1. User Requirements
      * 1.1.1. Sign-up and Login
         * 1.1.1.1. Children who want to be a member of website shall be able to create new account by providing their username, e-mail and password.
