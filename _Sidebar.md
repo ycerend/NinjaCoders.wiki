@@ -2,6 +2,7 @@
 ### home
 * [home][home]
 ### requirements
+* [glossary][requirements]
 * [requirements][requirements]
 ### architecture diagram
 * [architecture diagram][diagram]
