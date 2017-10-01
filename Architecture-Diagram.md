@@ -6,4 +6,4 @@
 
 
 
-[![image](https://i.resimyukle.xyz/y28PGL.png)](https://resimyukle.xyz/resim/y28PGL)
+[![image](https://imgur.com/a/WMmmi)](https://resimyukle.xyz/resim/y28PGL)
