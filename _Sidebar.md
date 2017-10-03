@@ -6,7 +6,10 @@
 * [requirements][requirements]
 ### architecture diagram
 * [architecture diagram][diagram]
+### database models
+* [database models][models]
 
 [home]: https://github.com/ycerend/NinjaCoders/wiki
 [requirements]: https://github.com/ycerend/NinjaCoders/wiki/Project-Requirements
 [diagram]: https://github.com/ycerend/NinjaCoders/wiki/Architecture-Diagram
+[models]: https://github.com/ycerend/NinjaCoders/wiki/Database-Models
