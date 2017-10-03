@@ -58,7 +58,7 @@
     body: String,
     }, {timestamps: true})
     // ...
-### Answer
+### Answer // embedded
     // ...
     ({
     id: ObjectID,
