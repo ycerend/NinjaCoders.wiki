@@ -16,4 +16,4 @@
 [requirements]: https://github.com/ycerend/NinjaCoders/wiki/Project-Requirements
 [diagram]: https://github.com/ycerend/NinjaCoders/wiki/Architecture-Diagram
 [models]: https://github.com/ycerend/NinjaCoders/wiki/Database-Models
-[links]: https://github.com/ycerend/NinjaCoders/wiki/Links
+[links]: https://github.com/ycerend/NinjaCoders/wiki/Resources
