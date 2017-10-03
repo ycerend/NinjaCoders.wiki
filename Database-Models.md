@@ -68,3 +68,13 @@
     body: String,
     }, {timestamps: true})
     // ...
+
+### code // embedded
+    // ...
+    ({
+    id: ObjectID,
+    courses: [Course],
+    type: Question,
+    createdBy: User
+    }, {timestamps: true})
+    // ...
