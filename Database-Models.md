@@ -69,7 +69,7 @@
     }, {timestamps: true})
     // ...
 
-### code // embedded
+### code // new schema
     // ...
     ({
     id: ObjectID,
