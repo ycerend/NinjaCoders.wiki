@@ -9,6 +9,7 @@
     passhash: String,
     pass: String,
     age: Number,
+    code:Schema.Types.Mixed,
     image: String,
     salt: String,
     types:[],
