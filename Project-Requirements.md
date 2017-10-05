@@ -16,9 +16,9 @@
 # Functional Requirements
  * 1.1. User Requirements
      * 1.1.1. Sign-up and Login
-        * 1.1.1.1. Children who want to be a member of website shall be able to create new account by providing their username, e-mail and password.
-        * 1.1.1.2. Children coming from our educations shall be able to create new account by providing their username, e-mail, password and the given code.
-        * 1.1.1.3. Children forgetting their passwords or usernames should be able to learn their passwords and usernames via their e-mail addresses.
+        * 1.1.1.1. Users who want to be a member of website shall be able to create new account by providing their username, e-mail(optinal) and password.
+        * 1.1.1.2. Users coming from our educations shall be able to create new account by providing their username, e-mail, password and the given code.
+        * 1.1.1.3. Users forgetting their passwords or usernames should be able to learn their passwords and usernames via their e-mail addresses.
 
      * 1.1.2. Trainee requirements
         * 1.1.2.1 Every trainee should be able to access their predefined courses.
