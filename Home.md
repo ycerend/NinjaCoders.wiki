@@ -18,7 +18,7 @@ Geleceği bizim cocuklarimiz tasarlayacak, kodlayacak, gelistirecek.
 
 Biz inaniyoruz, peki siz?
 
-Ninjacoders bu hayallerle cocuklari Türkiye'nin en başarılı genc muhendisleriyle bulusturuyor. Teknolojiyi onlarla  erken yasta  tanistiriyor, hayallerini gerceklestirirken onlara ihtiyaclari olan tum bilgileri veriyor. Bogazici universitesinde okuyan en iyi beyinler onlara yol gosteriyor.
+Ninjacoders bu hayallerle cocuklari Türkiye'nin en başarılı genc muhendisleriyle bulusturuyor. Teknolojiyi onlarla  erken yasta  tanistiriyor, bu hayallerini gerceklestirirken onlara ihtiyaclari olan bilgileri veriyor. !!!Bogazici universitesinde onlara yol gosteriyor.!!!! (bilememdim)
 
 4-8 yas grubu icin oyuncak,
 8- 14 yas grubu icin dersler,
